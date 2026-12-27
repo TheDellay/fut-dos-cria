@@ -16,5 +16,19 @@ public class Jogador {
         this.posicao = posicao;
     }
 
-
+    public String getNome() {
+        return nome;
+    }
+    public LocalDate getDataNascimento() {
+        return dataNascimento;
+    }
+    public double getAltura() {
+        return altura;
+    }
+    public String getMelhorPe() {
+        return melhorPe;
+    }
+    public String getPosicao() {
+        return posicao;
+    }
 }

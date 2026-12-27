@@ -1,3 +1,4 @@
+import java.time.LocalDate;
 import java.util.Scanner;
 
 public class Main {
@@ -15,6 +16,12 @@ public class Main {
             switch (opcao) {
                 case 1:
                     System.out.println("Você escolheu Futebol");
+                    Jogador jogador1 = new Jogador("Dellay", LocalDate.of(1990,9,10), 1.85, "Canhoto", "Linha");
+                    System.out.println("Novo jogador registrado!" + "\nNome: " +jogador1.getNome() +
+                            "\nData de nascimento: " + jogador1.getDataNascimento() +
+                            "\nAltura: " + jogador1.getAltura() +
+                            "\nMelhor pé: " +jogador1.getMelhorPe() +
+                            "\nPosição: " + jogador1.getPosicao());
                     break;
                 case 2:
                     System.out.println("Fechar o Aplicativo");
@@ -36,5 +43,8 @@ public class Main {
                     System.out.println("Opção inválida!");
             }
         }
+
+
+
     }
 }
