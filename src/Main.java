@@ -18,10 +18,22 @@ public class Main {
                     break;
                 case 2:
                     System.out.println("Fechar o Aplicativo");
-                    noAplicativo = false;
+                    int sair;
+                    do {
+                        System.out.println("Deseja realmente fechar o aplicativo?\n 1 - Sim\n 2 - Não");
+                        sair = sc.nextInt();
+
+                        if (sair != 1 && sair != 2) {
+                            System.out.println("Opção inválida!");
+                        }
+                    } while (sair != 1 && sair != 2);
+
+                    if (sair == 1) {
+                        noAplicativo = false;
+                    }
                     break;
                 default:
-                    System.out.println("Opção invalida!");
+                    System.out.println("Opção inválida!");
             }
         }
     }
