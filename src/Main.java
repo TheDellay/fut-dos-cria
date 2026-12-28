@@ -12,11 +12,14 @@ public class Main {
             System.out.println("1 - Futebol");
             System.out.println("2 - Fechar o Aplicativo");
             int opcao = sc.nextInt();
+            sc.nextLine(); //Limpa a sobra do ENTER após a linha acima
 
             switch (opcao) {
                 case 1:
                     System.out.println("Você escolheu Futebol");
-                    Jogador jogador1 = new Jogador("Dellay", LocalDate.of(1990,9,10), 1.85, "Canhoto", "Linha");
+                    System.out.println("Digite seu nome: ");
+                    String nomeJogador = sc.nextLine();
+                    Jogador jogador1 = new Jogador(nomeJogador, LocalDate.of(1990,9,10), 1.85, "Canhoto", "Linha");
                     System.out.println("Novo jogador registrado!" + "\nNome: " +jogador1.getNome() +
                             "\nData de nascimento: " + jogador1.getDataNascimento() +
                             "\nAltura: " + jogador1.getAltura() +
