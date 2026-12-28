@@ -14,12 +14,29 @@ public class Main {
             int opcao = sc.nextInt();
             sc.nextLine(); //Limpa a sobra do ENTER após a linha acima
 
+
             switch (opcao) {
                 case 1:
                     System.out.println("Você escolheu Futebol");
                     System.out.println("Digite seu nome: ");
                     String nomeJogador = sc.nextLine();
-                    Jogador jogador1 = new Jogador(nomeJogador, LocalDate.of(1990,9,10), 1.85, "Canhoto", "Linha");
+                    System.out.println("Qual seu melhor pé? \n1-Destro \n2-Canhoto \n3-Ambidestro");
+                    String melhorPe = sc.next();
+                    switch (melhorPe) {
+                        case "1":
+                            melhorPe = "Destro";
+                            break;
+                            case "2":
+                                melhorPe = "Canhoto";
+                                break;
+                                case "3":
+                                    melhorPe = "Ambidestro";
+                                    break;
+                                    default:
+                                        melhorPe = "Não informado.";
+                                        break;
+                    }
+                    Jogador jogador1 = new Jogador(nomeJogador, LocalDate.of(1990,9,10), 1.85, melhorPe, "Linha");
                     System.out.println("Novo jogador registrado!" + "\nNome: " +jogador1.getNome() +
                             "\nData de nascimento: " + jogador1.getDataNascimento() +
                             "\nAltura: " + jogador1.getAltura() +
