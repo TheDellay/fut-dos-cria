@@ -26,18 +26,32 @@ public class Main {
                         case "1":
                             melhorPe = "Destro";
                             break;
-                            case "2":
-                                melhorPe = "Canhoto";
-                                break;
-                                case "3":
-                                    melhorPe = "Ambidestro";
-                                    break;
-                                    default:
-                                        melhorPe = "Não informado.";
-                                        break;
+                        case "2":
+                            melhorPe = "Canhoto";
+                            break;
+                        case "3":
+                            melhorPe = "Ambidestro";
+                            break;
+                        default:
+                            melhorPe = "Não informado.";
+                            break;
+                    } sc.nextLine(); //Limpa a sobra do ENTER após a linha acima
+
+                    System.out.println("Posição onde joga: \n1-Goleiro \n2-Linha");
+                    String posicao = sc.nextLine();
+                    switch (posicao) {
+                        case "1":
+                            posicao = "Goleiro";
+                            break;
+                        case "2":
+                            posicao = "Linha";
+                            break;
+                        default:
+                            posicao = "Não informado.";
                     }
-                    Jogador jogador1 = new Jogador(nomeJogador, LocalDate.of(1990,9,10), 1.85, melhorPe, "Linha");
-                    System.out.println("Novo jogador registrado!" + "\nNome: " +jogador1.getNome() +
+                    Jogador jogador1 = new Jogador(nomeJogador, LocalDate.of(1990,9,10), 1.85, melhorPe, posicao);
+                    System.out.println("Novo jogador registrado!" +
+                            "\nNome: " +jogador1.getNome() +
                             "\nData de nascimento: " + jogador1.getDataNascimento() +
                             "\nAltura: " + jogador1.getAltura() +
                             "\nMelhor pé: " +jogador1.getMelhorPe() +
