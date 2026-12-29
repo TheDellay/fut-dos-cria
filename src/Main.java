@@ -49,7 +49,11 @@ public class Main {
                         default:
                             posicao = "Não informado.";
                     }
-                    Jogador jogador1 = new Jogador(nomeJogador, LocalDate.of(1990,9,10), 1.85, melhorPe, posicao);
+
+                    System.out.println("Digite sua altura: ");
+                    double altura = sc.nextDouble();
+
+                    Jogador jogador1 = new Jogador(nomeJogador, LocalDate.of(1990,9,10), altura, melhorPe, posicao);
                     System.out.println("Novo jogador registrado!" +
                             "\nNome: " +jogador1.getNome() +
                             "\nData de nascimento: " + jogador1.getDataNascimento() +
