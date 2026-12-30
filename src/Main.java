@@ -18,8 +18,20 @@ public class Main {
             switch (opcao) {
                 case 1:
                     System.out.println("Você escolheu Futebol");
+
                     System.out.println("Digite seu nome: ");
                     String nomeJogador = sc.nextLine();
+
+                    System.out.println("Digite o dia do seu nascimento:");
+                    int diaNascimento = sc.nextInt();
+                    System.out.println("Digite seu mês de nascimento:");
+                    int mesNascimento = sc.nextInt();
+                    System.out.println("Digite seu ano de nascimento:");
+                    int anoNascimento = sc.nextInt();
+
+                    System.out.println("Digite sua altura: (Ex.: 1,75)");
+                    double altura = sc.nextDouble();
+
                     System.out.println("Qual seu melhor pé? \n1-Destro \n2-Canhoto \n3-Ambidestro");
                     String melhorPe = sc.next();
                     switch (melhorPe) {
@@ -50,10 +62,11 @@ public class Main {
                             posicao = "Não informado.";
                     }
 
-                    System.out.println("Digite sua altura: ");
-                    double altura = sc.nextDouble();
 
-                    Jogador jogador1 = new Jogador(nomeJogador, LocalDate.of(1990,9,10), altura, melhorPe, posicao);
+
+
+
+                    Jogador jogador1 = new Jogador(nomeJogador, LocalDate.of(anoNascimento, mesNascimento, diaNascimento), altura, melhorPe, posicao);
                     System.out.println("Novo jogador registrado!" +
                             "\nNome: " +jogador1.getNome() +
                             "\nData de nascimento: " + jogador1.getDataNascimento() +
@@ -81,7 +94,6 @@ public class Main {
                     System.out.println("Opção inválida!");
             }
         }
-
 
 
     }
