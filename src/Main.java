@@ -1,14 +1,16 @@
 import java.time.LocalDate;
+import java.util.ArrayList;
 import java.util.Scanner;
 
 public class Main {
     static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
+        ArrayList<Jogador> jogadores = new ArrayList<>();
         boolean noAplicativo = true;
 
         while (noAplicativo) {
-            System.out.println("Bem vindo(a) ao Fut dos Cria");
+            System.out.println("Bem vindo(a) ao D'Cria Sports");
             System.out.println("1 - Futebol");
             System.out.println("2 - Fechar o Aplicativo");
             int opcao = sc.nextInt();
@@ -63,16 +65,15 @@ public class Main {
                     }
 
 
-
-
-
                     Jogador jogador1 = new Jogador(nomeJogador, LocalDate.of(anoNascimento, mesNascimento, diaNascimento), altura, melhorPe, posicao);
+                    jogadores.add(jogador1);
                     System.out.println("Novo jogador registrado!" +
                             "\nNome: " +jogador1.getNome() +
                             "\nData de nascimento: " + jogador1.getDataNascimento() +
                             "\nAltura: " + jogador1.getAltura() +
                             "\nMelhor pé: " +jogador1.getMelhorPe() +
                             "\nPosição: " + jogador1.getPosicao());
+                    System.out.println("No momento há " + jogadores.size() + " jogadores cadastrados.");
                     break;
                 case 2:
                     System.out.println("Fechar o Aplicativo");
