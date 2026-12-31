@@ -12,7 +12,8 @@ public class Main {
         while (noAplicativo) {
             System.out.println("Bem vindo(a) ao D'Cria Sports");
             System.out.println("1 - Futebol");
-            System.out.println("2 - Fechar o Aplicativo");
+            System.out.println("2 - Ver jogadores cadastrados");
+            System.out.println("3 - Fechar o Aplicativo");
             int opcao = sc.nextInt();
             sc.nextLine(); //Limpa a sobra do ENTER após a linha acima
 
@@ -75,7 +76,19 @@ public class Main {
                             "\nPosição: " + jogador1.getPosicao());
                     System.out.println("No momento há " + jogadores.size() + " jogadores cadastrados.");
                     break;
+
                 case 2:
+                    System.out.println("Lista de jogadores:");
+                    if (!jogadores.isEmpty()) {
+                        for (Jogador jogador : jogadores) {
+                            System.out.println("Nome: " + jogador.getNome());
+                        }
+                } else {
+                        System.out.println("Nenhum jogador registrado.");
+                    }
+                    break;
+
+                case 3:
                     System.out.println("Fechar o Aplicativo");
                     int sair;
                     do {
